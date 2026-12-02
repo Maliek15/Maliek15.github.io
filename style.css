@@ -4,9 +4,15 @@ body {
 }
 
 h1 {
+   font-family: 'Dynamix', Times New Roman, Times, serif;
+  font-size: 65px; /* Absolute size */
+  text-align: center;
   color: navy;
 }
-
+@font-face {
+  font-family: 'Dynamix';
+  src: url('Dyamix.ttf')
+     
 p {
   color: #333;
 }
