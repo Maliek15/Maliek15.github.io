@@ -5,12 +5,12 @@ body {
 }
 
 h1 {
-   font-family: 'Super Whales';
+   font-family: 'Super-Whales';
   font-size: 65px; /* Absolute size */
 }
 @font-face {
-  font-family: 'Super Whales';
-  src: url('./Super Whales.ttf') format('truetype');
+  font-family: 'Super-Whales';
+  src: url('./Super-Whales.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
