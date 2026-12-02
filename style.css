@@ -4,14 +4,16 @@ body {
 }
 
 h1 {
-   font-family: 'Dynamix', Times New Roman, Times, serif;
+   font-family: 'Dynamix';
   font-size: 65px; /* Absolute size */
   text-align: center;
-  color: navy;
+  color: #9BBF54
 }
 @font-face {
   font-family: 'Dynamix';
-  src: url('Dyamix.ttf')
+  src: url('Dyamix.ttf') format('truetype');
+  font-display: swap;
+}
      
 p {
   color: #333;
