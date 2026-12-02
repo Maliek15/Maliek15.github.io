@@ -6,8 +6,8 @@ body {
 
 h1 {
    font-family: 'SuperWhales';
-  font-size: 65px; /* Absolute size */
-   font-color: #fff;
+   font-size: 65px;
+   color: #fff;
 }
 @font-face {
   font-family: 'SuperWhales';
