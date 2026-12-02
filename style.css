@@ -1,12 +1,12 @@
 body {
    font-family: sans-serif;
-  background-color: #f4f6fb;
+   background-color: #f4f6fb;
+   text-align: center;
 }
 
 h1 {
    font-family: 'Dynamix';
   font-size: 65px; /* Absolute size */
-  text-align: center;
   color: #9BBF54
 }
 @font-face {
