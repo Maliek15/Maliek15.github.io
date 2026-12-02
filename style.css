@@ -11,8 +11,7 @@ h1 {
 }
 @font-face {
   font-family: 'Dynamix';
-  src: url('Dyamix.ttf') format('truetype');
-  font-display: swap;
+  src: url('Dyamix.ttf');
 }
      
 p {
