@@ -23,26 +23,6 @@ h1 {
   font-display: swap;
 }
 
-.hero {
-  text-align: center;
-  padding: 30px 20px;
-}
-
-.tagline {
-  color: white;
-  font-size: 20px;
-  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
-}
-
-.button {
-  display: inline-block;
-  background: #1a3a5c;
-  color: white;
-  padding: 10px 20px;
-  border-radius: 8px;
-  text-decoration: none;
-}
-
 p {
   color: #333;
 }
