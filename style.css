@@ -9,6 +9,10 @@ h1 {
    font-size: 65px;
    color: #fff;
 }
+
+.card h1 {
+  color: #1a3a5c;
+   
 @font-face {
   font-family: 'SuperWhales';
   src: url('./SuperWhales.ttf') format('truetype');
