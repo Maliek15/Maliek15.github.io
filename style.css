@@ -11,7 +11,7 @@ h1 {
 }
 
 .card h1 {
-  color: #1a3a5c;
+  color: #0000ff;
    
 @font-face {
   font-family: 'SuperWhales';
@@ -47,4 +47,8 @@ font-size: 16px;
    max-width: 100%;
    height: auto;
    border-radius: 10px;
+}
+
+.card: hover {
+   transform: translateY(-5px);
 }
